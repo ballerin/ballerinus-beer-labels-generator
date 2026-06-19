@@ -1,0 +1,52 @@
+brand:
+  text: "BALLERINUS"
+  arc: 100
+  size: 82
+  offset: -1
+
+style:
+  text: "Weißbier"
+  arc: 60
+  size: 72
+  offset: 0
+
+info:
+  left: "4.6%"
+  right: "33cl"
+  size: 38
+  angle: 115
+
+logos:
+  left: "wheat.png"
+  right: "wheat.png"
+  left_size: 180
+  right_size: 180
+  flip_left: true
+  flip_right: false
+  recolor: "#FFBF00"
+
+colors:
+  primary: "#FFBF00"
+  secondary: "#E8D5A3"
+  background: "#0D0D0D"
+  text: "#E8D5A3"
+
+rings:
+  outer_width: 16
+  secondary_width: 16
+  inner_width: 10
+  band_width: 100
+
+centerpiece:
+  image: "monk.png"
+  zoom: 2.1
+  offset_x: -15
+  offset_y: 0
+
+dimensions:
+  canvas_width: 800
+  canvas_height: 1000
+  margin_x: 20
+  margin_y: 20
+
+font: "OldLondon.ttf"

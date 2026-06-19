@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated PDFs (PNGs are kept as examples)
+output/pdf/
+
+# Temp files
+*.jpg.tmp
+_temp_sheet.jpg

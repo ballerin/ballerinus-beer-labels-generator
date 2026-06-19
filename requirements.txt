@@ -1,0 +1,5 @@
+Pillow>=10.0.0
+PyYAML>=6.0
+reportlab>=4.0
+aggdraw>=1.4
+flake8>=7.0
